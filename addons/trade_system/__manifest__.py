@@ -1,0 +1,32 @@
+# -*- coding: utf-8 -*-
+{
+    'name': 'TradeSystem',
+    'version': '18.0.1.0.0',
+    'category': 'Sales',
+    'summary': 'Trade management with delivery acceptance for Azerbaijan',
+    'description': """
+TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
+=====================================================================
+* Delivery Acceptance Act (Qəbul-Təhvil Aktı) with full state machine
+* VÖEN (Tax ID) validation on partners
+* QWeb PDF report for formal acceptance documents
+* AZN exchange rate sync from Central Bank of Azerbaijan (cbar.az)
+* Legacy data migration from CSV via XML-RPC
+    """,
+    'author': 'zeynnalow',
+    'website': 'https://github.com/zeynnalow/odoo-trade-az',
+    'license': 'LGPL-3',
+    'depends': [
+        'sale_management',
+        'stock',
+        'contacts',
+    ],
+    'data': [
+        'security/trade_system_groups.xml',
+        'security/ir.model.access.csv',
+        'views/res_partner_views.xml',
+    ],
+    'installable': True,
+    'application': True,
+    'auto_install': False,
+}
