@@ -7,7 +7,7 @@
         <field name="arch" type="xml">
             <xpath expr="//header/button[@name='action_cancel']" position="before">
                 <button name="action_create_acceptance_act"
-                        string="Qəbul aktı yarat"
+                        string="Create Acceptance Act"
                         type="object"
                         class="btn-secondary"
                         invisible="state != 'sale'"/>
@@ -20,7 +20,7 @@
                         invisible="acceptance_act_count == 0">
                     <field name="acceptance_act_count"
                            widget="statinfo"
-                           string="Qəbul Aktları"/>
+                           string="Acceptance Acts"/>
                 </button>
             </xpath>
         </field>

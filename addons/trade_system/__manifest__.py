@@ -7,7 +7,7 @@
     'description': """
 TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
 =====================================================================
-* Delivery Acceptance Act (Qəbul-Təhvil Aktı) with full state machine
+* Delivery Acceptance Act with full workflow state machine
 * VÖEN (Tax ID) validation on partners
 * QWeb PDF report for formal acceptance documents
 * AZN exchange rate sync from Central Bank of Azerbaijan (cbar.az)
@@ -30,6 +30,8 @@ TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
         'views/sale_order_views.xml',
         'views/stock_picking_views.xml',
         'views/menu_views.xml',
+        'reports/acceptance_act_report.xml',
+        'reports/acceptance_act_template.xml',
     ],
     'installable': True,
     'application': True,

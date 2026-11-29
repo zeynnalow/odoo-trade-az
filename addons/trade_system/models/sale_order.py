@@ -8,10 +8,10 @@ class SaleOrder(models.Model):
     acceptance_act_ids = fields.One2many(
         comodel_name='trade.delivery.acceptance',
         inverse_name='sale_order_id',
-        string='Qəbul aktları',
+        string='Acceptance Acts',
     )
     acceptance_act_count = fields.Integer(
-        string='Qəbul aktları sayı',
+        string='Acceptance Acts Count',
         compute='_compute_acceptance_act_count',
     )
 
@@ -80,7 +80,7 @@ class SaleOrder(models.Model):
 
         return {
             'type': 'ir.actions.act_window',
-            'name': _('Qəbul-Təhvil Aktı'),
+            'name': _('Delivery Acceptance Act'),
             'res_model': 'trade.delivery.acceptance',
             'view_mode': 'form',
             'res_id': act.id,

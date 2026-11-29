@@ -19,7 +19,7 @@ class ResPartner(models.Model):
         (
             'voen_unique',
             'unique(voen)',
-            'This VÖEN is already registered to another partner!',
+            'This VÖEN is already registered to another partner.',
         ),
     ]
 
@@ -31,11 +31,9 @@ class ResPartner(models.Model):
                 continue
             if not re.fullmatch(r'[0-9]{10}', partner.voen):
                 raise ValidationError(_(
-                    "VÖEN must be exactly 10 digits! "
-                    "(VÖEN tam 10 rəqəmdən ibarət olmalıdır!)"
+                    "VÖEN must consist of exactly 10 digits."
                 ))
             if partner.voen[-1] not in ('1', '2'):
                 raise ValidationError(_(
-                    "The last digit of VÖEN must be '1' (legal entity) or '2' (individual)! "
-                    "(VÖEN-in sonuncu rəqəmi '1' (hüquqi şəxs) və ya '2' (fiziki şəxs) olmalıdır!)"
+                    "The last digit of VÖEN must be '1' (legal entity) or '2' (individual)."
                 ))

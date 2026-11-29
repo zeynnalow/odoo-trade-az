@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_acceptance_act" model="ir.actions.report">
+        <field name="name">Delivery Acceptance Act</field>
+        <field name="model">trade.delivery.acceptance</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">trade_system.report_acceptance_act</field>
+        <field name="report_file">trade_system.report_acceptance_act</field>
+        <field name="print_report_name">'Delivery Acceptance Act - %s' % (object.name)</field>
+        <field name="binding_model_id" ref="model_trade_delivery_acceptance"/>
+        <field name="binding_type">report</field>
+    </record>
+</odoo>

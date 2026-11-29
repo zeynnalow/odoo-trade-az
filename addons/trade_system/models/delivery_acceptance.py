@@ -5,12 +5,12 @@ from odoo.exceptions import UserError
 
 class TradeDeliveryAcceptance(models.Model):
     _name = 'trade.delivery.acceptance'
-    _description = 'Delivery Acceptance Act (Qəbul-Təhvil Aktı)'
+    _description = 'Delivery Acceptance Act'
     _inherit = ['mail.thread', 'mail.activity.mixin']
     _order = 'date_act desc, id desc'
 
     name = fields.Char(
-        string='Akt №',
+        string='Act Number',
         readonly=True,
         default='New',
         copy=False,
@@ -18,88 +18,88 @@ class TradeDeliveryAcceptance(models.Model):
     )
     state = fields.Selection(
         selection=[
-            ('draft', 'Qaralama'),
-            ('confirmed', 'Təsdiqlənib'),
-            ('in_transit', 'Yolda'),
-            ('delivered', 'Çatdırılıb'),
-            ('accepted', 'Qəbul edilib'),
-            ('done', 'Tamamlandı'),
-            ('cancelled', 'Ləğv edilib'),
+            ('draft', 'Draft'),
+            ('confirmed', 'Confirmed'),
+            ('in_transit', 'In Transit'),
+            ('delivered', 'Delivered'),
+            ('accepted', 'Accepted'),
+            ('done', 'Done'),
+            ('cancelled', 'Cancelled'),
         ],
-        string='Vəziyyət',
+        string='Status',
         default='draft',
         required=True,
         copy=False,
         tracking=True,
     )
     date_act = fields.Date(
-        string='Akt tarixi',
+        string='Act Date',
         default=fields.Date.today,
         required=True,
         tracking=True,
     )
     date_delivery = fields.Date(
-        string='Təhvil tarixi',
+        string='Delivery Date',
         tracking=True,
     )
     sale_order_id = fields.Many2one(
         comodel_name='sale.order',
-        string='Satış sifarişi',
+        string='Sale Order',
         ondelete='restrict',
         tracking=True,
     )
     picking_id = fields.Many2one(
         comodel_name='stock.picking',
-        string='Çatdırılma',
+        string='Delivery Order',
         ondelete='set null',
         tracking=True,
     )
     partner_id = fields.Many2one(
         comodel_name='res.partner',
-        string='Müştəri',
+        string='Customer',
         required=True,
         tracking=True,
     )
     company_id = fields.Many2one(
         comodel_name='res.company',
-        string='Şirkət',
+        string='Company',
         default=lambda self: self.env.company,
         required=True,
     )
     currency_id = fields.Many2one(
         comodel_name='res.currency',
-        string='Valyuta',
+        string='Currency',
         related='company_id.currency_id',
         store=True,
         readonly=True,
     )
     driver_name = fields.Char(
-        string='Sürücü',
+        string='Driver',
         tracking=True,
     )
     vehicle_plate = fields.Char(
-        string='Nömrə nişanı',
+        string='Vehicle Plate',
         tracking=True,
     )
     line_ids = fields.One2many(
         comodel_name='trade.delivery.acceptance.line',
         inverse_name='acceptance_id',
-        string='Məhsul sətirləri',
+        string='Product Lines',
         copy=True,
     )
     amount_total = fields.Float(
-        string='Ümumi məbləğ',
+        string='Total Amount',
         compute='_compute_amount_total',
         store=True,
     )
     notes = fields.Text(
-        string='Qeydlər',
+        string='Notes',
     )
     sender_signature = fields.Char(
-        string='Təhvil verən',
+        string='Delivered By',
     )
     receiver_signature = fields.Char(
-        string='Qəbul edən',
+        string='Received By',
     )
 
     @api.depends('line_ids.subtotal')
@@ -131,8 +131,7 @@ class TradeDeliveryAcceptance(models.Model):
                 ))
             if not rec.driver_name or not rec.vehicle_plate:
                 raise UserError(_(
-                    "Driver name and vehicle plate are required before sending to transit! "
-                    "(Yola salmaq üçün sürücü adı və nömrə nişanı daxil edilməlidir!)"
+                    "Driver name and vehicle plate are required before sending to transit."
                 ))
             rec.state = 'in_transit'
 
@@ -157,8 +156,7 @@ class TradeDeliveryAcceptance(models.Model):
                 ))
             if not rec.line_ids:
                 raise UserError(_(
-                    "At least one product line is required to accept the delivery! "
-                    "(Qəbul etmək üçün ən azı bir məhsul sətri olmalıdır!)"
+                    "At least one product line is required to accept the delivery."
                 ))
             rec.state = 'accepted'
 
@@ -196,7 +194,7 @@ class TradeDeliveryAcceptanceLine(models.Model):
 
     acceptance_id = fields.Many2one(
         comodel_name='trade.delivery.acceptance',
-        string='Qəbul aktı',
+        string='Acceptance Act',
         ondelete='cascade',
         required=True,
     )
@@ -206,25 +204,25 @@ class TradeDeliveryAcceptanceLine(models.Model):
     )
     product_id = fields.Many2one(
         comodel_name='product.product',
-        string='Məhsul',
+        string='Product',
         required=True,
     )
     description = fields.Char(
-        string='Təsvir',
+        string='Description',
     )
     quantity = fields.Float(
-        string='Miqdar',
+        string='Quantity',
         default=1.0,
     )
     uom_id = fields.Many2one(
         comodel_name='uom.uom',
-        string='Ölçü vahidi',
+        string='Unit of Measure',
     )
     unit_price = fields.Float(
-        string='Qiymət',
+        string='Unit Price',
     )
     subtotal = fields.Float(
-        string='Cəmi',
+        string='Subtotal',
         compute='_compute_subtotal',
         store=True,
     )

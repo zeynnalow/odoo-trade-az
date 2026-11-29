@@ -4,7 +4,7 @@
         <field name="name">trade.delivery.acceptance.form</field>
         <field name="model">trade.delivery.acceptance</field>
         <field name="arch" type="xml">
-            <form string="Qəbul-Təhvil Aktı">
+            <form string="Delivery Acceptance Act">
                 <header>
                     <button name="action_confirm"
                             string="Confirm"
@@ -66,7 +66,7 @@
                         </group>
                     </group>
                     <notebook>
-                        <page string="Məhsullar" name="products">
+                        <page string="Products" name="products">
                             <field name="line_ids" readonly="state in ('accepted', 'done', 'cancelled')">
                                 <list editable="bottom">
                                     <field name="product_id"/>
@@ -74,7 +74,7 @@
                                     <field name="quantity"/>
                                     <field name="uom_id"/>
                                     <field name="unit_price" widget="monetary"/>
-                                    <field name="subtotal" widget="monetary" sum="Cəmi"/>
+                                    <field name="subtotal" widget="monetary" sum="Total"/>
                                     <field name="currency_id" column_invisible="True"/>
                                 </list>
                             </field>
@@ -84,15 +84,15 @@
                                        class="oe_subtotal_footer_separator"/>
                             </group>
                         </page>
-                        <page string="Əlavə məlumat" name="extra_info">
+                        <page string="Additional Info" name="extra_info">
                             <group>
-                                <group string="İmzalar">
+                                <group string="Signatures">
                                     <field name="sender_signature" readonly="state in ('done', 'cancelled')"/>
                                     <field name="receiver_signature" readonly="state in ('done', 'cancelled')"/>
                                 </group>
                             </group>
-                            <group string="Qeydlər">
-                                <field name="notes" nolabel="1" placeholder="Qeydlər..." readonly="state in ('done', 'cancelled')"/>
+                            <group string="Notes">
+                                <field name="notes" nolabel="1" placeholder="Additional notes..." readonly="state in ('done', 'cancelled')"/>
                             </group>
                         </page>
                     </notebook>
@@ -106,12 +106,12 @@
         <field name="name">trade.delivery.acceptance.list</field>
         <field name="model">trade.delivery.acceptance</field>
         <field name="arch" type="xml">
-            <list string="Qəbul-Təhvil Aktları" decoration-muted="state == 'cancelled'">
+            <list string="Delivery Acceptance Acts" decoration-muted="state == 'cancelled'">
                 <field name="name" decoration-bf="1"/>
                 <field name="date_act"/>
                 <field name="partner_id"/>
                 <field name="driver_name"/>
-                <field name="amount_total" widget="monetary" sum="Ümumi"/>
+                <field name="amount_total" widget="monetary" sum="Total"/>
                 <field name="currency_id" column_invisible="True"/>
                 <field name="state"
                        widget="badge"
@@ -128,7 +128,7 @@
         <field name="name">trade.delivery.acceptance.search</field>
         <field name="model">trade.delivery.acceptance</field>
         <field name="arch" type="xml">
-            <search string="Qəbul-Təhvil Aktlarını Axtar">
+            <search string="Search Delivery Acceptance Acts">
                 <field name="name"/>
                 <field name="partner_id"/>
                 <field name="driver_name"/>
