@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re
 
-from odoo import http
+from odoo import _, http
 from odoo.http import request
 
 STATE_BADGE_CLASSES = {
@@ -41,11 +41,11 @@ class TradeTrackingPortal(http.Controller):
         if request.httprequest.method == 'POST':
             values['searched'] = True
             if not act_number or not voen:
-                values['error_message'] = (
+                values['error_message'] = _(
                     "Please enter both the Acceptance Act Number and Partner VÖEN."
                 )
             elif act_number.lower() == 'new' or not re.fullmatch(r'[0-9]{10}', voen):
-                values['error_message'] = (
+                values['error_message'] = _(
                     "Please provide a valid Acceptance Act Number and a 10-digit Partner VÖEN."
                 )
             else:
@@ -56,7 +56,7 @@ class TradeTrackingPortal(http.Controller):
                 ], limit=1)
 
                 if not act:
-                    values['error_message'] = (
+                    values['error_message'] = _(
                         "No delivery acceptance act was found matching that Act Number and Partner VÖEN."
                     )
                 else:

@@ -1,0 +1,853 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* trade_system
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261124\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 15:56+0000\n"
+"PO-Revision-Date: 2026-11-29 15:56+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: trade_system
+#: model:ir.actions.report,print_report_name:trade_system.action_report_acceptance_act
+msgid "'Delivery Acceptance Act - %s' % (object.name)"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_res_partner__voen
+#: model:ir.model.fields,help:trade_system.field_res_users__voen
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__partner_voen
+msgid "10-digit Azerbaijani tax identification number (VÖEN)."
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "10-digit tax ID (e.g. 1234567891)"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "<strong>Authorized Name: </strong>"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid ""
+"<strong>Date: </strong>\n"
+"                                        <span style=\"display: inline-block; border-bottom: 1px solid #000; width: 130px;\"> </span>"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid ""
+"<strong>Signature: </strong>\n"
+"                                        <span style=\"display: inline-block; border-bottom: 1px solid #000; width: 175px;\"> </span>"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "<strong>VÖEN: </strong>"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Accept"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_stock_picking__acceptance_act_id
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__acceptance_id
+msgid "Acceptance Act"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Acceptance Act Number"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_sale_order__acceptance_act_ids
+#: model:ir.ui.menu,name:trade_system.menu_acceptance_acts
+#: model_terms:ir.ui.view,arch_db:trade_system.view_order_form_inherit_trade_system
+msgid "Acceptance Acts"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_sale_order__acceptance_act_count
+msgid "Acceptance Acts Count"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields.selection,name:trade_system.selection__trade_delivery_acceptance__state__accepted
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Accepted"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__date_act
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Act Date"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__name
+msgid "Act Number"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Act Reference:"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Additional Info"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Additional notes..."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.ui.menu,name:trade_system.menu_acceptance_acts_all
+msgid "All Acceptance Acts"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "At least one product line is required to accept the delivery."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/res_currency.py:0
+msgid "CBAR Exchange Rates"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.actions.server,name:trade_system.cron_cbar_rate_sync_ir_actions_server
+msgid "CBAR: Update AZN Exchange Rates"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Cancel"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields.selection,name:trade_system.selection__trade_delivery_acceptance__state__cancelled
+msgid "Cancelled"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__company_id
+msgid "Company"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.ui.menu,name:trade_system.menu_trade_system_config
+msgid "Configuration"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Confirm"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields.selection,name:trade_system.selection__trade_delivery_acceptance__state__confirmed
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Confirmed"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model,name:trade_system.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_order_form_inherit_trade_system
+msgid "Create Acceptance Act"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.ui.menu,name:trade_system.menu_acceptance_acts_new
+msgid "Create New"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.actions.act_window,help:trade_system.action_delivery_acceptance
+msgid "Create a new Delivery Acceptance Act"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__create_uid
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__create_date
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model,name:trade_system.model_res_currency
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__currency_id
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__partner_id
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Customer"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Customer (Receiver)"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__partner_voen
+msgid "Customer VÖEN"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Date"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Deliver"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields.selection,name:trade_system.selection__trade_delivery_acceptance__state__delivered
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Delivered"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__sender_signature
+msgid "Delivered By"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Delivered By (Sender)"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/sale_order.py:0
+#: model:ir.actions.report,name:trade_system.action_report_acceptance_act
+#: model:ir.model,name:trade_system.model_trade_delivery_acceptance
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Delivery Acceptance Act"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.actions.act_window,name:trade_system.action_delivery_acceptance
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_list
+msgid "Delivery Acceptance Acts"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model,name:trade_system.model_trade_delivery_acceptance_line
+msgid "Delivery Acceptance Line"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Delivery Acceptance Tracking"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__date_delivery
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Delivery Date"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__picking_id
+msgid "Delivery Order"
+msgstr ""
+
+#. module: trade_system
+#: model:website.menu,name:trade_system.menu_website_delivery_tracking
+msgid "Delivery Tracking"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__description
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Description"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Dispatched Items"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__display_name
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields.selection,name:trade_system.selection__trade_delivery_acceptance__state__done
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Done"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields.selection,name:trade_system.selection__trade_delivery_acceptance__state__draft
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Draft"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_stock_picking__driver_name
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__driver_name
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Driver"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "Driver name and vehicle plate are required before sending to transit."
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid ""
+"Enter your Acceptance Act Number and 10-digit Partner VÖEN to verify "
+"delivery status and dispatched items."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Group By"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__id
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__id
+msgid "ID"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__message_has_error
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields.selection,name:trade_system.selection__trade_delivery_acceptance__state__in_transit
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "In Transit"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__write_uid
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__write_date
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Lookup Acceptance Act"
+msgstr ""
+
+#. module: trade_system
+#: model:res.groups,name:trade_system.group_trade_manager
+msgid "Manager"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.actions.act_window,name:trade_system.action_delivery_acceptance_create
+msgid "New Acceptance Act"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/controllers/portal.py:0
+msgid ""
+"No delivery acceptance act was found matching that Act Number and Partner "
+"VÖEN."
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "No product lines recorded on this act."
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "No product lines recorded."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__notes
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Notes"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "Only accepted acts can be marked as done."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "Only cancelled acceptance acts can be reset to draft."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "Only confirmed acceptance acts can be sent to transit."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "Only delivered acceptance acts can be accepted."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "Only draft acceptance acts can be confirmed."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "Only draft or confirmed acceptance acts can be cancelled."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/delivery_acceptance.py:0
+msgid "Only in-transit acceptance acts can be marked as delivered."
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Partner"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Partner VÖEN"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Pending"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/controllers/portal.py:0
+msgid "Please enter both the Acceptance Act Number and Partner VÖEN."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/controllers/portal.py:0
+msgid ""
+"Please provide a valid Acceptance Act Number and a 10-digit Partner VÖEN."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__product_id
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Product"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Product / Description"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__line_ids
+msgid "Product Lines"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Products"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__quantity
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Quantity"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__receiver_signature
+msgid "Received By"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Received By (Receiver)"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Reset to Draft"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "STAMP"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__sale_order_id
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Sale Order"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model,name:trade_system.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "Search Delivery Acceptance Acts"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Send Transit"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+msgid "Signatures"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_search
+msgid "State"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__state
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Status"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__subtotal
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Subtotal"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Supplier (Sender)"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.actions.server,name:trade_system.action_sync_cbar_rates
+#: model:ir.ui.menu,name:trade_system.menu_trade_system_cbar_sync
+msgid "Sync CBAR Exchange Rates"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/res_currency.py:0
+msgid "Synchronized %d currency rates from CBAR."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/res_partner.py:0
+msgid "The last digit of VÖEN must be '1' (legal entity) or '2' (individual)."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.constraint,message:trade_system.constraint_res_partner_voen_unique
+msgid "This VÖEN is already registered to another partner."
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_form
+#: model_terms:ir.ui.view,arch_db:trade_system.view_delivery_acceptance_list
+msgid "Total"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__amount_total
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Total Amount"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "Track Delivery"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.module.category,name:trade_system.module_category_trade_system
+#: model:ir.ui.menu,name:trade_system.menu_trade_system_root
+msgid "TradeSystem"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model,name:trade_system.model_stock_picking
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Transfer"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/res_currency.py:0
+msgid ""
+"Unable to fetch CBAR exchange rates for %(today)s or %(yesterday)s: "
+"%(error)s"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__unit_price
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Unit Price"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance_line__uom_id
+msgid "Unit of Measure"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "UoM"
+msgstr ""
+
+#. module: trade_system
+#: model:res.groups,name:trade_system.group_trade_user
+msgid "User"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_stock_picking__vehicle_plate
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__vehicle_plate
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:trade_system.report_acceptance_act_document
+msgid "Vehicle Plate"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_res_partner__voen
+#: model:ir.model.fields,field_description:trade_system.field_res_users__voen
+msgid "VÖEN"
+msgstr ""
+
+#. module: trade_system
+#. odoo-python
+#: code:addons/trade_system/models/res_partner.py:0
+msgid "VÖEN must consist of exactly 10 digits."
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,field_description:trade_system.field_trade_delivery_acceptance__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: trade_system
+#: model:ir.model.fields,help:trade_system.field_trade_delivery_acceptance__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.view_partner_form_inherit_trade_system
+msgid "e.g. 1234567891"
+msgstr ""
+
+#. module: trade_system
+#: model_terms:ir.ui.view,arch_db:trade_system.portal_delivery_tracking
+msgid "e.g. ACT/2026/0001"
+msgstr ""

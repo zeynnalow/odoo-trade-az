@@ -60,6 +60,11 @@ class TradeDeliveryAcceptance(models.Model):
         required=True,
         tracking=True,
     )
+    partner_voen = fields.Char(
+        related='partner_id.voen',
+        string='Customer VÖEN',
+        readonly=True,
+    )
     company_id = fields.Many2one(
         comodel_name='res.company',
         string='Company',
