@@ -1,3 +1,7 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 access_res_partner_trade_user,res.partner.trade.user,base.model_res_partner,group_trade_user,1,1,1,0
 access_res_partner_trade_manager,res.partner.trade.manager,base.model_res_partner,group_trade_manager,1,1,1,1
+access_delivery_acceptance_user,trade.delivery.acceptance.user,model_trade_delivery_acceptance,group_trade_user,1,1,1,0
+access_delivery_acceptance_manager,trade.delivery.acceptance.manager,model_trade_delivery_acceptance,group_trade_manager,1,1,1,1
+access_delivery_acceptance_line_user,trade.delivery.acceptance.line.user,model_trade_delivery_acceptance_line,group_trade_user,1,1,1,0
+access_delivery_acceptance_line_manager,trade.delivery.acceptance.line.manager,model_trade_delivery_acceptance_line,group_trade_manager,1,1,1,1

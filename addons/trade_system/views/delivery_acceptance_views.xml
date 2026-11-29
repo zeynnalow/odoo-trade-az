@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_delivery_acceptance_form" model="ir.ui.view">
+        <field name="name">trade.delivery.acceptance.form</field>
+        <field name="model">trade.delivery.acceptance</field>
+        <field name="arch" type="xml">
+            <form string="Qəbul-Təhvil Aktı">
+                <header>
+                    <button name="action_confirm"
+                            string="Confirm"
+                            type="object"
+                            class="btn-primary"
+                            invisible="state != 'draft'"/>
+                    <button name="action_send_transit"
+                            string="Send Transit"
+                            type="object"
+                            class="btn-primary"
+                            invisible="state != 'confirmed'"/>
+                    <button name="action_deliver"
+                            string="Deliver"
+                            type="object"
+                            class="btn-primary"
+                            invisible="state != 'in_transit'"/>
+                    <button name="action_accept"
+                            string="Accept"
+                            type="object"
+                            class="btn-primary"
+                            invisible="state != 'delivered'"/>
+                    <button name="action_done"
+                            string="Done"
+                            type="object"
+                            class="btn-primary"
+                            invisible="state != 'accepted'"/>
+                    <button name="action_cancel"
+                            string="Cancel"
+                            type="object"
+                            invisible="state not in ('draft', 'confirmed')"/>
+                    <button name="action_reset_draft"
+                            string="Reset to Draft"
+                            type="object"
+                            invisible="state != 'cancelled'"/>
+                    <field name="state"
+                           widget="statusbar"
+                           statusbar_visible="draft,confirmed,in_transit,delivered,accepted,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box"/>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" readonly="1"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="partner_id" readonly="state not in ('draft', 'confirmed')"/>
+                            <field name="date_act" readonly="state not in ('draft', 'confirmed')"/>
+                            <field name="sale_order_id" readonly="state not in ('draft', 'confirmed')"/>
+                            <field name="picking_id" readonly="state not in ('draft', 'confirmed')"/>
+                        </group>
+                        <group>
+                            <field name="driver_name" readonly="state in ('in_transit', 'delivered', 'accepted', 'done', 'cancelled')"/>
+                            <field name="vehicle_plate" readonly="state in ('in_transit', 'delivered', 'accepted', 'done', 'cancelled')"/>
+                            <field name="date_delivery" readonly="state in ('done', 'cancelled')"/>
+                            <field name="company_id" groups="base.group_multi_company" readonly="state not in ('draft', 'confirmed')"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Məhsullar" name="products">
+                            <field name="line_ids" readonly="state in ('accepted', 'done', 'cancelled')">
+                                <list editable="bottom">
+                                    <field name="product_id"/>
+                                    <field name="description"/>
+                                    <field name="quantity"/>
+                                    <field name="uom_id"/>
+                                    <field name="unit_price" widget="monetary"/>
+                                    <field name="subtotal" widget="monetary" sum="Cəmi"/>
+                                    <field name="currency_id" column_invisible="True"/>
+                                </list>
+                            </field>
+                            <group class="oe_subtotal_footer" colspan="2" name="acceptance_total">
+                                <field name="amount_total"
+                                       widget="monetary"
+                                       class="oe_subtotal_footer_separator"/>
+                            </group>
+                        </page>
+                        <page string="Əlavə məlumat" name="extra_info">
+                            <group>
+                                <group string="İmzalar">
+                                    <field name="sender_signature" readonly="state in ('done', 'cancelled')"/>
+                                    <field name="receiver_signature" readonly="state in ('done', 'cancelled')"/>
+                                </group>
+                            </group>
+                            <group string="Qeydlər">
+                                <field name="notes" nolabel="1" placeholder="Qeydlər..." readonly="state in ('done', 'cancelled')"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_delivery_acceptance_list" model="ir.ui.view">
+        <field name="name">trade.delivery.acceptance.list</field>
+        <field name="model">trade.delivery.acceptance</field>
+        <field name="arch" type="xml">
+            <list string="Qəbul-Təhvil Aktları" decoration-muted="state == 'cancelled'">
+                <field name="name" decoration-bf="1"/>
+                <field name="date_act"/>
+                <field name="partner_id"/>
+                <field name="driver_name"/>
+                <field name="amount_total" widget="monetary" sum="Ümumi"/>
+                <field name="currency_id" column_invisible="True"/>
+                <field name="state"
+                       widget="badge"
+                       decoration-info="state == 'draft'"
+                       decoration-primary="state in ('confirmed', 'in_transit')"
+                       decoration-warning="state == 'delivered'"
+                       decoration-success="state in ('accepted', 'done')"
+                       decoration-danger="state == 'cancelled'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_delivery_acceptance_search" model="ir.ui.view">
+        <field name="name">trade.delivery.acceptance.search</field>
+        <field name="model">trade.delivery.acceptance</field>
+        <field name="arch" type="xml">
+            <search string="Qəbul-Təhvil Aktlarını Axtar">
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="driver_name"/>
+                <field name="vehicle_plate"/>
+                <separator/>
+                <filter string="Draft" name="filter_draft" domain="[('state', '=', 'draft')]"/>
+                <filter string="Confirmed" name="filter_confirmed" domain="[('state', '=', 'confirmed')]"/>
+                <filter string="In Transit" name="filter_in_transit" domain="[('state', '=', 'in_transit')]"/>
+                <filter string="Delivered" name="filter_delivered" domain="[('state', '=', 'delivered')]"/>
+                <filter string="Accepted" name="filter_accepted" domain="[('state', '=', 'accepted')]"/>
+                <filter string="Done" name="filter_done" domain="[('state', '=', 'done')]"/>
+                <group expand="0" string="Group By">
+                    <filter string="Partner" name="group_partner" domain="[]" context="{'group_by': 'partner_id'}"/>
+                    <filter string="Date" name="group_date" domain="[]" context="{'group_by': 'date_act'}"/>
+                    <filter string="State" name="group_state" domain="[]" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+</odoo>

@@ -24,7 +24,10 @@ TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
     'data': [
         'security/trade_system_groups.xml',
         'security/ir.model.access.csv',
+        'data/sequence_data.xml',
         'views/res_partner_views.xml',
+        'views/delivery_acceptance_views.xml',
+        'views/menu_views.xml',
     ],
     'installable': True,
     'application': True,
