@@ -19,6 +19,14 @@
         <field name="target">current</field>
     </record>
 
+    <record id="action_sync_cbar_rates" model="ir.actions.server">
+        <field name="name">Sync CBAR Exchange Rates</field>
+        <field name="model_id" ref="base.model_res_currency"/>
+        <field name="groups_id" eval="[(4, ref('trade_system.group_trade_manager'))]"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_sync_cbar_rates()</field>
+    </record>
+
     <menuitem id="menu_trade_system_root"
               name="TradeSystem"
               web_icon="trade_system,static/description/icon.png"
@@ -46,4 +54,11 @@
               parent="menu_trade_system_root"
               groups="trade_system.group_trade_manager"
               sequence="90"/>
+
+    <menuitem id="menu_trade_system_cbar_sync"
+              name="Sync CBAR Exchange Rates"
+              parent="menu_trade_system_config"
+              action="action_sync_cbar_rates"
+              groups="trade_system.group_trade_manager"
+              sequence="10"/>
 </odoo>

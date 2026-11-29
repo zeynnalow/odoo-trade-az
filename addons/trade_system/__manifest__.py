@@ -17,6 +17,7 @@ TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
     'website': 'https://github.com/zeynnalow/odoo-trade-az',
     'license': 'LGPL-3',
     'depends': [
+        'base',
         'sale_management',
         'stock',
         'contacts',
@@ -25,6 +26,7 @@ TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
         'security/trade_system_groups.xml',
         'security/ir.model.access.csv',
         'data/sequence_data.xml',
+        'data/cron_data.xml',
         'views/res_partner_views.xml',
         'views/delivery_acceptance_views.xml',
         'views/sale_order_views.xml',
