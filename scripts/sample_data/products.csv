@@ -1,0 +1,6 @@
+name,default_code,list_price,type,categ_name,barcode
+"Çay dəsti (12 nəfərlik)",PROD-001,45.00,consu,All,8680001234567
+"Dəmir boru DN50",PROD-002,12.50,consu,All,8680001234568
+"Sement M400 (50kq)",PROD-003,8.90,consu,All,8680001234569
+"Pambıq parça (1m)",PROD-004,6.75,consu,All,8680001234570
+"Ofis stulu (erqonomik)",PROD-005,320.00,consu,All,8680001234571

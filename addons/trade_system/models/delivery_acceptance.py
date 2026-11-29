@@ -121,6 +121,7 @@ class TradeDeliveryAcceptance(models.Model):
                     or 'New'
                 )
             rec.state = 'confirmed'
+        return True
 
     def action_send_transit(self):
         """Move confirmed acceptance act to in_transit after verifying driver details."""
@@ -134,6 +135,7 @@ class TradeDeliveryAcceptance(models.Model):
                     "Driver name and vehicle plate are required before sending to transit."
                 ))
             rec.state = 'in_transit'
+        return True
 
     def action_deliver(self):
         """Mark in-transit acceptance act as delivered and record delivery date."""
@@ -146,6 +148,7 @@ class TradeDeliveryAcceptance(models.Model):
                 'date_delivery': fields.Date.today(),
                 'state': 'delivered',
             })
+        return True
 
     def action_accept(self):
         """Accept delivered goods after verifying at least one product line exists."""
@@ -159,6 +162,7 @@ class TradeDeliveryAcceptance(models.Model):
                     "At least one product line is required to accept the delivery."
                 ))
             rec.state = 'accepted'
+        return True
 
     def action_done(self):
         """Finalize accepted delivery acceptance act."""
@@ -168,6 +172,7 @@ class TradeDeliveryAcceptance(models.Model):
                     "Only accepted acts can be marked as done."
                 ))
             rec.state = 'done'
+        return True
 
     def action_cancel(self):
         """Cancel a draft or confirmed acceptance act."""
@@ -177,6 +182,7 @@ class TradeDeliveryAcceptance(models.Model):
                     "Only draft or confirmed acceptance acts can be cancelled."
                 ))
             rec.state = 'cancelled'
+        return True
 
     def action_reset_draft(self):
         """Reset a cancelled acceptance act back to draft."""
@@ -186,6 +192,7 @@ class TradeDeliveryAcceptance(models.Model):
                     "Only cancelled acceptance acts can be reset to draft."
                 ))
             rec.state = 'draft'
+        return True
 
 
 class TradeDeliveryAcceptanceLine(models.Model):

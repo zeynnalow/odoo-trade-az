@@ -11,6 +11,7 @@ TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
 * VÖEN (Tax ID) validation on partners
 * QWeb PDF report for formal acceptance documents
 * AZN exchange rate sync from Central Bank of Azerbaijan (cbar.az)
+* Public customer delivery tracking portal
 * Legacy data migration from CSV via XML-RPC
     """,
     'author': 'zeynnalow',
@@ -21,6 +22,7 @@ TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
         'sale_management',
         'stock',
         'contacts',
+        'website',
     ],
     'data': [
         'security/trade_system_groups.xml',
@@ -32,6 +34,7 @@ TradeSystem — Odoo 18 Custom Module for Azerbaijani Trade Operations
         'views/sale_order_views.xml',
         'views/stock_picking_views.xml',
         'views/menu_views.xml',
+        'views/portal_templates.xml',
         'reports/acceptance_act_report.xml',
         'reports/acceptance_act_template.xml',
     ],

@@ -1,0 +1,6 @@
+name,voen,phone,email,street,city,is_company
+"Azər Ticarət MMC",1234567891,+994501234567,info@azertrade.az,"Nizami küç. 42",Bakı,True
+"Caspian Logistics LLC",2345678912,+994502345678,ops@casplog.az,"H.Əliyev pr. 100",Bakı,True
+"Nərgiz İsmayılova",3456789012,+994503456789,nargiz@mail.az,"28 May küç. 15",Gəncə,False
+"BakıStroy MMC",4567890121,+994504567890,info@bakistry.az,"Atatürk pr. 55",Bakı,True
+"Şirvan Food HoReCa",5678901232,+994505678901,order@shirvanfood.az,"Heydər Əliyev pr. 7",Şirvan,True
