@@ -9,6 +9,7 @@ services:
       - pgdata:/var/lib/postgresql/data
     ports:
       - "5433:5432"
+    command: postgres -c shared_buffers=128MB -c work_mem=4MB -c maintenance_work_mem=64MB -c effective_cache_size=256MB
 
   odoo:
     image: odoo:18.0
@@ -20,7 +21,6 @@ services:
       - ./addons:/mnt/extra-addons
       - ./odoo.conf:/etc/odoo/odoo.conf
       - odoo-data:/var/lib/odoo
-    command: ["--dev", "xml,reload"]
 
 volumes:
   pgdata:

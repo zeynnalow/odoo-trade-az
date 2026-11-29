@@ -11,9 +11,23 @@ __pycache__/
 .vscode/
 .idea/
 
-# Environment
+# Environment & Secrets
 .env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
 *.log
+
+# Backups & Dumps
+*.bak
+*.backup
+*.sql
+*.dump
+*.orig
+*.swp
+*~
 
 # OS
 .DS_Store
